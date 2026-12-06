@@ -1,5 +1,4 @@
 import OMAReductions.R_Erdos142_erdos_142_variants_lower_R3_H2_R3_H2_R2_H1_R3_H2_R3
-import Mathlib
 
 -- Base-12 digits coloured by a three-colouring of the residues mod 12 without monochromatic
 -- progressions, then induction on the number of digits (the argument of the first merged proof).
